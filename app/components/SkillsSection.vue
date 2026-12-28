@@ -24,6 +24,11 @@ const groups = [
     items: ['Laravel', 'PHP', 'Livewire', 'Vue.js', 'JavaScript', 'MySQL', 'REST APIs', 'Authentication & RBAC', 'MVC architecture'],
   },
   {
+    label: 'AI & architecture',
+    hint: 'What I build and write about',
+    items: ['Artificial Intelligence', 'AI Agents', 'Prompt Engineering', 'System Architecture'],
+  },
+  {
     label: 'Also comfortable with',
     hint: 'Used on projects and coursework',
     items: ['Nuxt.js', 'Python', 'Java'],
@@ -39,17 +44,26 @@ const groups = [
 <style scoped>
 .stack-grid {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
   border-top: 1px solid var(--ink);
 }
 
 .stack-group {
-  padding: 1.5rem 2rem 0 0;
+  padding: 1.5rem 2rem 2rem 0;
 }
 
 .stack-group + .stack-group {
   padding-left: 2rem;
   border-left: 1px solid var(--rule);
+}
+
+.stack-group:nth-child(odd) {
+  padding-left: 0;
+  border-left: none;
+}
+
+.stack-group:nth-child(n + 3) {
+  border-top: 1px solid var(--rule);
 }
 
 .group-label {
