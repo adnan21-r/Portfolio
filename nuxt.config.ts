@@ -1,5 +1,5 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
-const baseURL = process.env.NUXT_APP_BASE_URL || (process.env.GITHUB_ACTIONS ? '/Portfolio/' : '/')
+const baseURL = process.env.NUXT_APP_BASE_URL || '/'
 
 // Runs before first paint: opt into entrance animations unless the visitor prefers
 // reduced motion. If the app never hydrates, drop the flag so content stays visible.
