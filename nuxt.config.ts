@@ -26,7 +26,9 @@ export default defineNuxtConfig({
         { name: 'twitter:card', content: 'summary' }
       ],
       link: [
-        { rel: 'icon', type: 'image/x-icon', href: `${baseURL}favicon.ico` },
+        { rel: 'icon', sizes: '32x32', href: `${baseURL}favicon.ico?v=2` },
+        { rel: 'icon', type: 'image/svg+xml', href: `${baseURL}favicon.svg?v=2` },
+        { rel: 'apple-touch-icon', href: `${baseURL}apple-touch-icon.png` },
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
         { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400..600&family=Martian+Mono:wght@400;500&display=swap' }
